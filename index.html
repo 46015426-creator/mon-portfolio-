@@ -1,28 +1,81 @@
-<!DOCTYPE html><html lang="fr"><head>
+<!doctype html>
+<html lang="fr">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Page provisoire du portfolio de compétences BUT GEA.">
-<title>Portfolio en construction | BUT GEA</title>
+<title>Zacaria Oujeddi, portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#172a38;--muted:#425767;--accent:#0d685e;--paper:#f5f8f6;--line:#d5e0dc}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;display:flex;flex-direction:column}main{width:min(100% - 40px,920px);margin:auto;padding:64px 0}.eyebrow{font-size:.77rem;letter-spacing:.15em;font-weight:750;text-transform:uppercase;color:var(--accent)}.panel{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(24px,6vw,64px);box-shadow:0 20px 70px #17372b0c;overflow:hidden}.status{display:inline-flex;align-items:center;gap:8px;color:var(--accent);background:#e7f3ef;border-radius:100px;padding:6px 12px;font-size:.85rem;font-weight:700}.dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}h1{font-size:clamp(2.4rem,7vw,4.8rem);line-height:1.04;letter-spacing:-.055em;margin:28px 0 16px;max-width:760px}p{color:var(--muted);max-width:610px;margin:0 0 22px}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:36px 0 0}.tile{background:#f5f8f6;border:1px solid var(--line);border-radius:14px;padding:18px}.number{font-size:.85rem;font-weight:700;color:var(--accent)}h2{font-size:1.2rem;margin:5px 0} .tile p{font-size:.88rem;margin:0}footer{padding:24px 20px;text-align:center;color:var(--muted);font-size:.82rem} @media(max-width:620px){main{padding:28px 0}.tiles{grid-template-columns:1fr}.panel{border-radius:18px}}
+:root{color-scheme:light;--bg:#f5f8f7;--ink:#14263d;--soft:#4c5d70;--line:#0b7a6b;--band:#14263d;--on:#fff;--sun:#f2c230;--rule:#cfdcda}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1b2b;--ink:#eaf1f3;--soft:#a9bac8;--line:#3cc2ab;--band:#1b3050;--on:#fff;--rule:#2b405b}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.1rem/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+.w{max-width:860px;margin:auto;padding:0 24px}
+header{background:var(--band);color:var(--on);padding:28px 0 56px}
+nav{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:64px}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1{font-size:clamp(3rem,11vw,6rem);font-weight:800;letter-spacing:-.02em}
+header p{max-width:34em;margin-top:20px;font-size:1.3rem}
+.btn{display:inline-block;margin:28px 12px 0 0;padding:10px 20px;border:2px solid var(--sun);border-radius:40px;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.btn.main{background:var(--sun);color:#14263d}
+section{padding-top:64px}
+h2{font-size:2rem;margin-bottom:24px}
+.voie{list-style:none}
+.voie li{position:relative;padding:0 0 32px 40px}
+.voie li::before{content:"";position:absolute;left:8px;top:14px;bottom:-14px;width:6px;background:var(--line)}
+.voie li:last-child::before{display:none}
+.voie li::after{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:5px solid var(--line)}
+.voie li:first-child::after{background:var(--sun)}
+h3{font-size:1.3rem;font-weight:500}
+.d{color:var(--soft)}
+.q{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.q div{border-top:4px solid var(--line);padding-top:14px}
+footer{margin-top:64px;border-top:1px solid var(--rule);padding:32px 0 48px}
 </style>
 </head>
 <body>
-<main>
-<p class="eyebrow">BUT1 GEA <span style="text-decoration-line: underline; font-family: inherit; font-size: inherit; text-transform: inherit;">46015426 </span>· SAÉ Portfolio · 2026–2027</p>
-<article class="panel">
-<span class="status"><span class="dot" aria-hidden="true"></span>Site provisoire</span>
-<h1>Mon portfolio<br>est en cours de construction.</h1>
-<p>Ce site accueillera mes réalisations, mes preuves personnelles et mon projet professionnel. Une première étape vers la présentation de mon parcours et de mes compétences. Mais, ce site n'est pas encore <span style="text-decoration-line: underline; font-family: inherit; font-size: inherit; text-transform: inherit;">definitif</span>, j'y apporterai des <span style="text-decoration-line: underline; font-family: inherit; font-size: inherit; text-transform: inherit;">modifications </span>ou des <span style="text-decoration-line: underline; font-family: inherit; font-size: inherit; text-transform: inherit;">ajouts </span>dans le futur.</p>
-<div class="tiles" aria-label="Les trois compétences communes du BUT GEA">
-<section class="tile"><span class="number">01</span><h2>Analyser</h2><p>Comprendre les processus de l’organisation dans son environnement.</p></section>
-<section class="tile"><span class="number">02</span><h2>Décider</h2><p>Aider à la prise de décision.</p></section>
-<section class="tile"><span class="number">03</span><h2>Piloter</h2><p>Piloter les relations avec les parties prenantes de l’organisation.</p></section>
-</div>
-</article>
+<header>
+  <div class="w">
+    <nav aria-label="Sections"><a href="#apropos">À propos</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav>
+    <h1>Zacaria Oujeddi</h1>
+    <p>Étudiant en BUT Gestion des entreprises et des administrations à l’Université Paris Nanterre. J’habite aux Mureaux.</p>
+    <a class="btn main" href="mailto:zacaria.oujeddi@gmail.com">M’écrire</a>
+    <a class="btn" href="https://www.linkedin.com/in/zacariao-720900433">Voir mon LinkedIn</a>
+  </div>
+</header>
+<main class="w">
+  <section id="apropos">
+    <h2>À propos</h2>
+    <p>J’ai effectué deux stages d’observation, l’un en classe de troisième et l’autre en seconde générale. J’ai ensuite réalisé un job d’été à la mairie des Mureaux, puis participé cette année au dispositif du Passeport citoyen. Ces expériences m’ont permis de développer mon autonomie, de renforcer mon sens des responsabilités et de mieux comprendre le monde professionnel et ses exigences.</p>
+  </section>
+  <section id="parcours">
+    <h2>Parcours</h2>
+    <ol class="voie">
+      <li><h3>BUT GEA, Université Paris Nanterre</h3><p class="d">Depuis septembre 2026</p></li>
+      <li><h3>Passeport citoyen, Mairie des Mureaux</h3><p class="d">Octobre 2026</p></li>
+      <li><h3>Assistant agent d’entretien, Mairie des Mureaux</h3><p class="d">Août 2025, job d’été</p></li>
+      <li><h3>Assistant administratif accueil, Aquaboulevard de Paris</h3><p class="d">Juin 2024</p></li>
+      <li><h3>Assistant éducateur sportif, Mairie des Mureaux</h3><p class="d">Janvier 2023</p></li>
+    </ol>
+  </section>
+  <section id="competences">
+    <h2>Compétences</h2>
+    <div class="q">
+      <div><h3>Autonomie</h3></div>
+      <div><h3>Sens du service public</h3></div>
+      <div><h3>Responsabilité écologique</h3></div>
+    </div>
+  </section>
 </main>
-<footer>Université Paris Nanterre · BUT GEA · Année universitaire 2026–2027</footer>
-
-
-</body></html>
+<footer id="contact">
+  <div class="w">
+    <h2>Contact</h2>
+    <p><a href="mailto:zacaria.oujeddi@gmail.com">zacaria.oujeddi@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/zacariao-720900433">Profil LinkedIn</a></p>
+  </div>
+</footer>
+</body>
+</html>
